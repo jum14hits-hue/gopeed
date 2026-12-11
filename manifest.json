@@ -1,0 +1,15 @@
+{
+  "name": "pan123",
+  "author": "gopeed-cloud",
+  "title": "123云盘",
+  "description": "解析123云盘分享链接。",
+  "version": "1.0.0",
+  "scripts": [{
+    "event": "onResolve",
+    "match": { "urls": ["*://www.123pan.com/s/*", "*://123pan.com/s/*"] },
+    "entry": "index.js"
+  }],
+  "settings": [
+    { "name": "cookie", "title": "123云盘Cookie", "type": "string", "value": "" }
+  ]
+}
